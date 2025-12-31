@@ -1,0 +1,20 @@
+local Players = game:GetService("Players")
+local UserInputService = game:GetService("UserInputService")
+local TweenService = game:GetService("TweenService")
+local SoundService = game:GetService("SoundService")
+
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+
+local isTransformed = false
+local originalDesc = nil
+local glitchSound = nil
+local screenGui = nil
+
+-- UGC Catalog IDs สำหรับ פרחים (VeggieBush set)
+local flowersDesc = Instance.new("HumanoidDescription")
+flowersDesc.Head = 80665274535322  -- Dynamic Head<grok:render card_id="b5d898" card_type="citation_card" type="render_inline_citation"><argument name="citation_id">0</argument></grok:render>
+flowersDesc.Torso = 132469735299535  -- Torso<grok:render card_id="f21bcc" card_type="citation_card" type="render_inline_citation"><argument name="citation_id">73</argument></grok:render>
+flowersDesc.LeftArm = 107457327708301  -- Left Arm<grok:render card_id="8be3f1" card_type="citation_card" type="render_inline_citation"><argument name="citation_id">87</argument></grok:render>
+flowersDesc.RightArm = 112947369239519  -- Right Arm
+end
